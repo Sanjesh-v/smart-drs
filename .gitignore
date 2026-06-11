@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+
+runs/
+datasets/frames/
+
+models/best.pt
+datasets/sample.mp4

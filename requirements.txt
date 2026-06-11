@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+numpy
+scipy
+pandas
+matplotlib
+plotly
+fastapi
+uvicorn
